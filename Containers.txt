@@ -1,0 +1,42 @@
+ When a developer working on an application and it was running in my local system.
+ To test the application i want to send the application to testing team or to add some other features i sent the application to my team.
+ The application might not work.. due to system configurations that i had in my system and the other don't have.
+
+ Sometimes even if you configured everything the application might not work.. due to the underlying software it had.
+ Like the OS : We might have windows.. some has MAC and the other had the LINUX
+
+ When it comes to servers which is having a lot of softwares running in it.
+
+
+Virtualization :
+
+application    => To Perform tasks   
+--------------
+   Host OS     => To use the hardware you need an operating system.. whenever you buy a laptop you will buy OS as well
+-------------
+  Hardware      
+
+
+Virtualization means you are installing a Guest OS on the Host OS.
+Can a System has two Operating System?
+-> Yes the system can have two Operating Systems but.. two Operating Systems cannot be used at once.
+
+
+Guest OS(Ubuntu)
+-----------------
+Virtual machine (Virtual machine which acts as hardware) Hypervisor : Virtual Machines will be implemented by Hypervisor
+----------------
+Host OS (windows)
+-------------------
+Hardware 
+
+
+Creating an Image:
+When you run OS.. it is running on your RAM.
+Remove all the running part and create a snapshot of it, which is a file.
+and sends it to your teammate.
+
+Make sure your teammate has a hypervisor in his system. 
+no need to send the configurations and everything .. they are actually getting the actual os itself
+
+**Now your software is not dependent on the hardware, now your software is actually dpendent on the virtual hardware.**

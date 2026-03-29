@@ -40,3 +40,24 @@ Make sure your teammate has a hypervisor in his system.
 no need to send the configurations and everything .. they are actually getting the actual os itself
 
 **Now your software is not dependent on the hardware, now your software is actually dpendent on the virtual hardware.**
+
+
+Suppose you might have multiple softwares/ Applications running on a single server.
+If those Applications are running on a single OS, then you don't have a isolation between the Applications.
+One application can be accessible to the other application if they are running on a single server.
+
+If you use different Guest OS for each application, then you can achieve the isolation between the applications.
+
+App1 | App2 | App3|
+OS   | OS   | OS  |
+===================
+Host OS
+====================
+Hardware
+
+Problems :
+1. You are running two operating systems.. Host OS, Guest OS in a single system.
+   your processor performance will decrease.
+2. Suppose you have host os Windows, and guest OS is also windows.. you are buying it twice.
+
+These problems will be solved by containers.

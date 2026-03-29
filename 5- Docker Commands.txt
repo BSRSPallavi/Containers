@@ -1,0 +1,57 @@
+>>docker --version
+-gets the docker version installed in your system.
+
+>>docker pull <image-name>
+--searches in docker hub with the image name.. and pull to your system.
+
+>>docker pull hello-world
+
+>>Name of the container is given by a algorithm.. which will assigns you a unique name everytime.
+>>when you pull a image, every images will be specified with some tag
+<image-name>:<version/tag>
+if you didn't specify any version, it will get you the image with the latest tag.
+
+>>docker images
+->returns you list of images you pulled
+
+>>docker help
+-> helps how to use commands.
+
+>>rm - to remove container
+>>rmi - to remove the image.
+
+>>docker ps-a
+-> list of containers you have and which ran and exited also
+
+>>docker ps
+only running containers you will get 
+
+>>docker rm container-id
+(remove the container with the specified id you will get id from the docker ps-a)
+
+>> docker rmi image-name
+(removes the image)
+
+*first you need to remove containers and then image
+*Viceversa will give you a error due to a existng contianer might be using the image you want to be deleted.
+
+>>docker create hello-world
+(Creates a container by pulling and running)
+
+instead of using create you can do manually as well
+
+>>docker search hello-world.
+seraches in docker hub and returns you a list of images.
+get the official one by looking the value as [OK] under official column
+
+docker pull hello-world
+
+docker create hello-world
+returns an id
+
+docker ps -a
+returns a information about containers which contains id as well but you will only get the small portion of the id here.
+
+docker start container-id
+docker stop container-id
+docker pause container-id

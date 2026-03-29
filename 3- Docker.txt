@@ -1,0 +1,41 @@
+Docker : A tool which will achieve containerization with set of tools available in it.
+
+Image : (Static blue print/ Template)Contains code + Configuration + Runtime environment + Dependencies
+Container :  A running instance of that Image
+            you can run multiple  containers from the same image.
+Components in a Docker:
+1. Docker Engine:
+
+
+DockerFile : To create a image, docker file is needed. where you mention your requirements.
+
+Docker Hub:
+A repository where you will find most of the base images.
+Every software companies created their own images 
+For Example: Oracle -> Oracle Image
+             Python -> Python Image
+             Mongo DB -> MongoDB image.
+
+Network Components: 
+Helps to connect with the external system.
+
+Volumes : Storage components.
+Helps to store data in the volumes.
+
+
+Docker Compose:
+A tool to run multiple containers as a single application.
+
+Without Docker Compose:
+
+You need to run each container separately with individual commands
+Container 1: docker run api-image
+Container 2: docker run database-image
+Container 3: docker run cache-image
+Manually handle networking between them
+Complex and error-prone
+With Docker Compose:
+
+Define all containers in a single .yaml file
+Specify which containers need to talk to each other
+Run everything with one command: docker-compose up

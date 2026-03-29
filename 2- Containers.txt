@@ -1,0 +1,27 @@
+Containers:
+-----------
+Containers include:
+
+Application code - your actual software
+Dependencies & libraries - everything the app needs to run
+Runtime environment - (Node.js, Python, Java, etc.)
+Configuration files - settings needed for the app like :DB files, env variables, json or yaml files, ports that app listens, logging settings, cache settings
+Shared OS Kernel - they use the host OS kernel instead of needing a full Guest OS
+
+
+Containers are light weighted.. no guest os needed as Virtual machines.
+
+Container software - means docker or other software which are able to run the containers.
+--------------------
+Host OS
+--------------------
+Hardware
+
+Here instead of running a software you are running a container here.
+So when you are sending it to testing or in production, you are sending the container not the running code.
+
+Which helps in
+1. isolation : Application will run in full packed containers, and will not communicate with the other applications running in the same Os.
+2. Only one OS: less load on system.
+3. Portable: Your application is portable, Write once run anywhere.
+4. Scalability : multiple instances can be created of a single container, which can scale the application based on the need.

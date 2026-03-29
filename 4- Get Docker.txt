@@ -1,0 +1,16 @@
+Check in command prompt : docker --version
+
+If not present.. go to google and get you docker (Docker download)
+What is Docker Desktop:
+Earlier docker will only run on the unix os.. to run on other os you need to install the unix.. 
+now with the help of docker desktop.. install you os compatible docker and you can run on any os
+
+with out downloading also we can use docker(Play with docker website)
+each session is only for 4 hours.
+
+
+WSL : (windows Subsystem for Linux):
+WSL (Windows Subsystem for Linux) lets you run a Linux environment directly on Windows without:
+
+Dual-booting
+Installing a separate Linux OS
